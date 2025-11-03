@@ -1,0 +1,126 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kusum's Art Gallery ᕙ⁠(⁠ ⁠ ⁠•⁠ ⁠‿⁠ ⁠•⁠ ⁠ ⁠)⁠ᕗ</title>
+  <meta name="description" content="Traditional and Fine Art Gallery by Kusum — Madhubani, Mandala, Folk Art, and more." />
+  <style>
+    :root{
+      --bg:#1b1a17;
+      --card:#2b2a26;
+      --accent:#d4a373;
+      --muted:#c5bba4;
+      --glass:rgba(255,255,255,0.03);
+      --text:#f2efe8;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Georgia',serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+    }
+    header{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:1rem 2rem;background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,0.5);
+    }
+    .brand{font-size:1.4rem;font-weight:bold;color:var(--accent);}
+    nav a{color:var(--muted);margin-left:1rem;text-decoration:none;transition:0.3s;}
+    nav a:hover{color:var(--accent)}.container{max-width:1100px;margin:auto;padding:2rem;}
+
+h1,h2,h3{font-family:'Times New Roman',serif;color:var(--accent);}
+h1{font-size:2rem;margin-bottom:1rem;text-align:center;}
+h2{font-size:1.6rem;margin-top:2rem;margin-bottom:1rem;}
+p{margin-bottom:1rem;}
+
+.about{
+  background:var(--card);
+  border-radius:12px;
+  padding:2rem;
+  box-shadow:0 0 20px rgba(0,0,0,0.4);
+  font-size:1.05rem;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1rem;
+  margin-top:1rem;
+}
+.art-item{
+  background:var(--card);
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 0 10px rgba(0,0,0,0.3);
+  text-align:center;
+}
+.art-item img{
+  width:100%;height:220px;object-fit:cover;
+}
+.art-item h4{margin:0.5rem 0;color:var(--accent)}
+.art-item p{color:var(--muted);margin-bottom:1rem;}
+
+.contact{
+  background:var(--card);
+  border-radius:12px;
+  padding:2rem;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+.contact a{
+  color:var(--accent);
+  text-decoration:none;
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  color:var(--muted);
+  margin-top:3rem;
+  padding-bottom:2rem;
+  font-size:0.9rem;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Kusum's Art Gallery ᕙ⁠(⁠ ⁠ ⁠•⁠ ⁠‿⁠ ⁠•⁠ ⁠ ⁠)⁠ᕗ</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>  <div class="container">
+    <section id="about" class="about">
+      <h1>About the Artist</h1>
+      <p>Kusum is a passionate and accomplished visual artist, holding a Diploma in Arts from Bangiya Sangeet Parishad University, Kolkata. With a deep-rooted love for creativity and culture, she specializes in Fine Arts and Traditional Indian Art forms such as Madhubani, Mandala, and Folk Art.</p>
+      <p>Over the years, Kusum has created more than 1,000 unique works of art, each reflecting her mastery of detail, color harmony, and storytelling through brushstrokes. Her creations beautifully blend heritage with contemporary elegance, earning admiration from art lovers across various regions.</p>
+      <p>Driven by an ever-evolving artistic vision, Kusum continues to explore diverse mediums and techniques, turning emotions and traditions into timeless pieces of art. Her works are not just paintings—they are expressions of soul, culture, and imagination.</p>
+    </section><section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <!-- Add artworks here later -->
+    <div class="art-item">
+      <img src="https://via.placeholder.com/400x300" alt="Sample Art">
+      <h4>Sample Artwork Title</h4>
+      <p>₹3,000</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Mail us to get more info or to purchase artworks:</p>
+  <p><a href="mailto:kusumccl@gmail.com">kusumccl@gmail.com</a></p>
+</section>
+
+  </div>  <footer>
+    © <span id="year"></span> Kusum's Art Gallery. All rights reserved.
+  </footer>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
